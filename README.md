@@ -2,7 +2,7 @@
 
 An end-to-end data analysis project simulating, cleaning, and visualizing logistics and supply chain operations across major Saudi cities (Riyadh, Jeddah, Dammam, and Abha).
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](Screenshot%202026-12-13%20011433.png)
 
 ## Tech Stack & Tools
 * **Python (NumPy, Pandas):** Synthetic data generation using probability distributions and automated data cleaning by handling missing values via mean and median imputation.
